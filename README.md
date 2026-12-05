@@ -81,7 +81,7 @@ Describe a community and generate a reviewable Discord layout of categories, cha
 
 **[PsydeClip](https://github.com/Chimthuwu/PsydeClip)**
 
-<img src="https://raw.githubusercontent.com/Chimthuwu/PsydeClip/main/marketing-site/public/shots/main-modern.png" alt="PsydeClip recording interface" width="100%">
+<img src="https://raw.githubusercontent.com/Chimthuwu/PsydeClip/main/marketing-site/public/shots-user/sample.png" alt="PsydeClip recording interface" width="100%">
 
 A Windows system-audio recorder with a rolling capture buffer, live visualisers and audio-to-MIDI export. [Website](https://psydeclip.pages.dev/) · [Download](https://github.com/Chimthuwu/PsydeClip/releases/latest).
 
