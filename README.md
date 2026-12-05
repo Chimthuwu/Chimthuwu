@@ -15,7 +15,7 @@ I build creative software, audio tools, interactive experiences and practical de
 
 ## Featured projects
 
-Four projects at the centre of my current work.
+A selection of flagship projects across desktop software, creative tools, AI utilities and games.
 
 | Project | What it is |
 |---|---|
@@ -23,6 +23,11 @@ Four projects at the centre of my current work.
 | **[FruitBat Studio](https://github.com/Chimthuwu/Fruitbat-Studio)** | A hybrid pattern-based and modular DAW built in Rust, combining a clip launcher, native audio engine, modulation and plug-in hosting. |
 | **[Nu-Tab](https://github.com/Chimthuwu/Nu-Tab)** | A minimal new-tab workspace with search, shortcuts, world clocks, optional weather, a GitHub workspace and an AI hub. [Open the app](https://nu-tab.pages.dev/). |
 | **[SkyJump3D](https://github.com/Chimthuwu/SkyJump3D)** | A first-person 3D sky-city platformer with traversal abilities, vehicles, combat, themed biomes and co-op. [Play](https://sky-jump.pages.dev/). |
+| **[Volley Prompt](https://github.com/Chimthuwu/Volley-Prompt)** | A Windows desktop app where Writer and Reviewer AIs iterate on prompts, with project-folder and screenshot support. |
+| **[AI-Powered Discord Server Generator](https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator)** | Describe a community and generate a reviewable Discord layout of categories, channels and roles, then approve it to build the server. |
+| **[PsydeClip](https://github.com/Chimthuwu/PsydeClip)** | A Windows system-audio recorder with a rolling capture buffer, live visualisers and audio-to-MIDI export. [Website](https://psydeclip.pages.dev/) · [Download](https://github.com/Chimthuwu/PsydeClip/releases/latest). |
+| **[PsydeNote](https://github.com/Chimthuwu/PsydeNote)** | An experimental FM/PM software synthesizer for VST3 and Windows standalone, with four operators, modulation, filters and effects. |
+
 ---
 
 ## More projects
