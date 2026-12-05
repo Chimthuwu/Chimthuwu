@@ -2,7 +2,7 @@
 
 # Chimthuwu
 
-**Independent developer · Creative software · Audio tools · AI-assisted applications**
+**Independent developer · Creative software · Audio tools · AI-powered Discord utilities**
 
 I build creative software, audio tools, interactive experiences and practical developer utilities — with a focus on distinctive interfaces and useful things people can actually run.
 
@@ -15,7 +15,7 @@ I build creative software, audio tools, interactive experiences and practical de
 
 ## Featured projects
 
-A visual selection of projects I'm most proud of. Each image links to the project.
+A selection of projects I'm most proud of — from AI-powered Discord tools to audio software and creative applications.
 
 <table>
 <tr>
@@ -36,19 +36,60 @@ A Windows desktop app where a Writer AI drafts a prompt and a Reviewer AI critiq
 </td>
 <td width="50%" valign="top">
 
+### 🤖 [AI-Powered Discord Server Generator](https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator)
+
+**Describe a community. Get its Discord server designed for you.**
+
+An AI-powered server designer that turns a natural-language prompt into a complete server layout — categories, channels and roles. Review the generated structure first, then approve it to build the server live. Uses free models through OpenRouter.
+
+<a href="https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator"><img src="https://raw.githubusercontent.com/Chimthuwu/AI-Powered-Discord-Server-Generator/master/screenshots/preview.png" alt="AI-generated Discord server layout preview" width="100%"></a>
+
+**Discord · Python · OpenRouter · AI generation**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧰 [BotKit](https://github.com/Chimthuwu/botkit)
+
+**Build a feature-rich Discord bot from a blank folder.**
+
+An AI-agent-guided bot provisioning runbook that builds a complete Discord bot from scratch. It can include music, AI chat, weather, verification, polls, reminders, utilities and the AI Server Designer — with free-tier model support.
+
+**Discord · Python · AI coding workflows**
+
+</td>
+<td width="50%" valign="top">
+
 ### 🎙️ [PsydeClip](https://github.com/Chimthuwu/PsydeClip)
 
-**A rolling-buffer system audio recorder for Windows.**
+**Never miss a moment of audio.**
 
-Continuously captures audio in memory so you can save the last few minutes whenever something worth keeping happens. Includes per-output WASAPI capture, visualisers, hotkeys and multiple recording modes.
+A Windows system-audio recorder that continuously captures into a rolling memory buffer. Save the last few minutes on demand, record specific output devices, explore live visualisers and export audio or MIDI.
 
-[View project and implementation](https://github.com/Chimthuwu/PsydeClip)
+<a href="https://github.com/Chimthuwu/PsydeClip"><img src="https://raw.githubusercontent.com/Chimthuwu/PsydeClip/main/marketing-site/public/shots-user/live-demo.gif" alt="PsydeClip live interface demonstration" width="100%"></a>
+
+[Website](https://psydeclip.pages.dev/) · [Download](https://github.com/Chimthuwu/PsydeClip/releases/latest)
 
 **Electron · React · TypeScript · NAudio**
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### 🎹 [PsydeNote](https://github.com/Chimthuwu/PsydeNote)
+
+**An experimental FM/PM software synthesizer.**
+
+A VST3 and Windows standalone instrument with four FM/PM operators, wavetable and sample sources, dual filters, effects, modulation and a layered arpeggiator/step sequencer.
+
+<a href="https://github.com/Chimthuwu/PsydeNote"><img src="https://raw.githubusercontent.com/Chimthuwu/PsydeNote/main/docs/screenshots/synth.png" alt="PsydeNote synthesizer interface" width="100%"></a>
+
+**C++ · JUCE · Elementary Audio · VST3**
+
+</td>
 <td width="50%" valign="top">
 
 ### 🎛️ [FruitBat Studio](https://github.com/Chimthuwu/Fruitbat-Studio)
@@ -60,19 +101,6 @@ A music workstation combining fast pattern sequencing with modular routing, modu
 <a href="https://github.com/Chimthuwu/Fruitbat-Studio"><img src="https://raw.githubusercontent.com/Chimthuwu/Fruitbat-Studio/main/docs/assets/screenshot-fruitbat.png" alt="FruitBat Studio interface" width="100%"></a>
 
 **Rust · Audio engine · Desktop software**
-
-</td>
-<td width="50%" valign="top">
-
-### 🎹 [PsydeNote](https://github.com/Chimthuwu/PsydeNote)
-
-**An experimental FM/PM software synthesizer.**
-
-A VST3 and Windows standalone instrument with four FM/PM operators, wavetable and sample sources, dual filters, effects, modulation and a layered arpeggiator/step sequencer.
-
-[Explore PsydeNote](https://github.com/Chimthuwu/PsydeNote)
-
-**C++ · JUCE · Elementary Audio · VST3**
 
 </td>
 </tr>
@@ -100,7 +128,7 @@ A local-first toolkit for preserving and exporting conversations from ChatGPT an
 
 A fast, ad-free transport tracker with real-time departures, stop-by-stop service details, a live vehicle map and saved journeys.
 
-<a href="https://railscope.pages.dev/"><img src="https://raw.githubusercontent.com/Chimthuwu/RailScope/main/docs/screenshots/live-map.png" alt="RailScope live transport map" width="100%"></a>
+<a href="https://github.com/Chimthuwu/RailScope"><img src="https://raw.githubusercontent.com/Chimthuwu/RailScope/main/docs/screenshots/live-map.png" alt="RailScope live transport map" width="100%"></a>
 
 [Open RailScope](https://railscope.pages.dev/)
 
@@ -131,7 +159,7 @@ A fast, ad-free transport tracker with real-time departures, stop-by-stop servic
 ### Developer tools
 
 - **[Free Fallback Kit](https://github.com/Chimthuwu/Free-Fallback-Kit)** — Lightweight tooling for resilient LLM fallback chains.
-- **[Shut-Up-Hermes](https://github.com/Chimthuwu/Shut-Up-Hermes)** — A small Discord-side control extension for Hermes, including an inline stop button so you can cut off an overlong voice/reply response without waiting for it to finish.
+- **[Shut-Up-Hermes](https://github.com/Chimthuwu/Shut-Up-Hermes)** — A small Discord-side control extension for Hermes, including an inline stop button so you can cut off an overlong response without waiting for it to finish.
 
 ---
 
