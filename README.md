@@ -15,7 +15,7 @@ I build creative software, audio tools, interactive experiences and practical de
 
 ## Featured projects
 
-A selection of projects I'm most proud of — from AI-powered Discord tools to audio software and creative applications.
+A small selection of projects with a clear interface or demo to explore.
 
 <table>
 <tr>
@@ -28,8 +28,6 @@ A selection of projects I'm most proud of — from AI-powered Discord tools to a
 A Windows desktop app where a Writer AI drafts a prompt and a Reviewer AI critiques it, going back and forth until the result is approved. Supports screenshots, project folders and models from multiple providers.
 
 <a href="https://github.com/Chimthuwu/Volley-Prompt"><img src="https://raw.githubusercontent.com/Chimthuwu/Volley-Prompt/main/docs/screenshots/composer.png" alt="Volley Prompt composer" width="100%"></a>
-
-[Watch the volley demo](https://raw.githubusercontent.com/Chimthuwu/Volley-Prompt/main/docs/gifs/02-volley.gif)
 
 **Electron · JavaScript · OpenRouter**
 
@@ -51,17 +49,6 @@ An AI-powered server designer that turns a natural-language prompt into a comple
 <tr>
 <td width="50%" valign="top">
 
-### 🧰 [BotKit](https://github.com/Chimthuwu/botkit)
-
-**Build a feature-rich Discord bot from a blank folder.**
-
-An AI-agent-guided bot provisioning runbook that builds a complete Discord bot from scratch. It can include music, AI chat, weather, verification, polls, reminders, utilities and the AI Server Designer — with free-tier model support.
-
-**Discord · Python · AI coding workflows**
-
-</td>
-<td width="50%" valign="top">
-
 ### 🎙️ [PsydeClip](https://github.com/Chimthuwu/PsydeClip)
 
 **Never miss a moment of audio.**
@@ -75,8 +62,6 @@ A Windows system-audio recorder that continuously captures into a rolling memory
 **Electron · React · TypeScript · NAudio**
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎹 [PsydeNote](https://github.com/Chimthuwu/PsydeNote)
@@ -90,60 +75,15 @@ A VST3 and Windows standalone instrument with four FM/PM operators, wavetable an
 **C++ · JUCE · Elementary Audio · VST3**
 
 </td>
-<td width="50%" valign="top">
-
-### 🎛️ [FruitBat Studio](https://github.com/Chimthuwu/Fruitbat-Studio)
-
-**A hybrid pattern-based and modular DAW, built in Rust.**
-
-A music workstation combining fast pattern sequencing with modular routing, modulation, a custom audio engine and a growing collection of instruments and devices.
-
-<a href="https://github.com/Chimthuwu/Fruitbat-Studio"><img src="https://raw.githubusercontent.com/Chimthuwu/Fruitbat-Studio/main/docs/assets/screenshot-fruitbat.png" alt="FruitBat Studio interface" width="100%"></a>
-
-**Rust · Audio engine · Desktop software**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🗃️ [ChatVault](https://github.com/Chimthuwu/chatvault)
-
-**Your AI conversations. Yours to keep.**
-
-A local-first toolkit for preserving and exporting conversations from ChatGPT and other AI platforms to Markdown, PDF, HTML and ZIP — with browser tools and a web app.
-
-<a href="https://chat-vault.pages.dev/"><img src="https://raw.githubusercontent.com/Chimthuwu/chatvault/main/site/og-image.png" alt="ChatVault project preview" width="100%"></a>
-
-[Open ChatVault](https://chat-vault.pages.dev/)
-
-**TypeScript · Browser tooling · Cloudflare**
-
-</td>
-<td width="50%" valign="top">
-
-### 🚆 [RailScope](https://github.com/Chimthuwu/RailScope)
-
-**Live transport information for Sydney and NSW.**
-
-A fast, ad-free transport tracker with real-time departures, stop-by-stop service details, a live vehicle map and saved journeys.
-
-<a href="https://github.com/Chimthuwu/RailScope"><img src="https://raw.githubusercontent.com/Chimthuwu/RailScope/main/docs/screenshots/live-map.png" alt="RailScope live transport map" width="100%"></a>
-
-[Open RailScope](https://railscope.pages.dev/)
-
-**React · TypeScript · MapLibre**
-
-</td>
 </tr>
 </table>
-
 ---
 
 ## More projects
 
 ### Creative software & audio
 
+- **[FruitBat Studio](https://github.com/Chimthuwu/Fruitbat-Studio)** — A hybrid pattern-based and modular DAW, built in Rust, with a custom audio engine, routing, modulation and instruments.
 - **[MBIRA](https://github.com/Chimthuwu/MBIRA)** — A physically modelled virtual mbira instrument, with a JavaScript sound engine and native/VST3 hosting experiments.
 - **[SensiblSound](https://github.com/Chimthuwu/SensiblSound)** — A browser-based multitrack vocal recording and editing studio.
 - **[VST3-to-CLAP](https://github.com/Chimthuwu/VST3-to-CLAP)** — A native tool for wrapping VST3 plug-ins as CLAP plug-ins.
@@ -158,6 +98,9 @@ A fast, ad-free transport tracker with real-time departures, stop-by-stop servic
 
 ### Developer tools
 
+- **[BotKit](https://github.com/Chimthuwu/botkit)** — An AI-agent-guided runbook for provisioning a feature-rich Discord bot from a blank folder, with optional music, AI chat, moderation and utility features.
+- **[ChatVault](https://github.com/Chimthuwu/chatvault)** — A local-first toolkit for preserving and exporting AI conversations. [Open the web app](https://chat-vault.pages.dev/).
+- **[RailScope](https://github.com/Chimthuwu/RailScope)** — A live transport tracker for Sydney and NSW, with service details, vehicle maps and saved journeys. [Open RailScope](https://railscope.pages.dev/).
 - **[Free Fallback Kit](https://github.com/Chimthuwu/Free-Fallback-Kit)** — Lightweight tooling for resilient LLM fallback chains.
 - **[Shut-Up-Hermes](https://github.com/Chimthuwu/Shut-Up-Hermes)** — A small Discord-side control extension for Hermes, including an inline stop button so you can cut off an overlong response without waiting for it to finish.
 
