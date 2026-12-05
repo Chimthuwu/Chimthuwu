@@ -17,16 +17,86 @@ I build creative software, audio tools, interactive experiences and practical de
 
 A selection of flagship projects across desktop software, creative tools, AI utilities and games.
 
-| Project | What it is |
-|---|---|
-| **[Desktop Time Machine](https://github.com/Chimthuwu/desktop-time-machine)** | A Windows retro-computing simulator with interchangeable desktops inspired by Windows 95, XP, classic Mac OS, Amiga and more. |
-| **[FruitBat Studio](https://github.com/Chimthuwu/Fruitbat-Studio)** | A hybrid pattern-based and modular DAW built in Rust, combining a clip launcher, native audio engine, modulation and plug-in hosting. |
-| **[Nu-Tab](https://github.com/Chimthuwu/Nu-Tab)** | A minimal new-tab workspace with search, shortcuts, world clocks, optional weather, a GitHub workspace and an AI hub. [Open the app](https://nu-tab.pages.dev/). |
-| **[SkyJump3D](https://github.com/Chimthuwu/SkyJump3D)** | A first-person 3D sky-city platformer with traversal abilities, vehicles, combat, themed biomes and co-op. [Play](https://sky-jump.pages.dev/). |
-| **[Volley Prompt](https://github.com/Chimthuwu/Volley-Prompt)** | A Windows desktop app where Writer and Reviewer AIs iterate on prompts, with project-folder and screenshot support. |
-| **[AI-Powered Discord Server Generator](https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator)** | Describe a community and generate a reviewable Discord layout of categories, channels and roles, then approve it to build the server. |
-| **[PsydeClip](https://github.com/Chimthuwu/PsydeClip)** | A Windows system-audio recorder with a rolling capture buffer, live visualisers and audio-to-MIDI export. [Website](https://psydeclip.pages.dev/) · [Download](https://github.com/Chimthuwu/PsydeClip/releases/latest). |
-| **[PsydeNote](https://github.com/Chimthuwu/PsydeNote)** | An experimental FM/PM software synthesizer for VST3 and Windows standalone, with four operators, modulation, filters and effects. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Desktop Time Machine](https://github.com/Chimthuwu/desktop-time-machine)**
+
+<img src="https://raw.githubusercontent.com/Chimthuwu/desktop-time-machine/HEAD/screenshots/gallery-win95.png" alt="Desktop Time Machine showing a Windows 95 desktop" width="100%">
+
+A Windows retro-computing simulator with interchangeable desktops inspired by Windows 95, XP, classic Mac OS, Amiga and more.
+
+</td>
+<td width="50%" valign="top">
+
+**[FruitBat Studio](https://github.com/Chimthuwu/Fruitbat-Studio)**
+
+<img src="https://raw.githubusercontent.com/Chimthuwu/Fruitbat-Studio/main/docs/assets/screenshot-fruitbat.png" alt="FruitBat Studio DAW workspace" width="100%">
+
+A hybrid pattern-based and modular DAW built in Rust, combining a clip launcher, native audio engine, modulation and plug-in hosting.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Nu-Tab](https://github.com/Chimthuwu/Nu-Tab)**
+
+<img src="https://raw.githubusercontent.com/Chimthuwu/Nu-Tab/main/docs/screenshots/new-tab.png" alt="Nu-Tab new tab workspace" width="100%">
+
+A minimal new-tab workspace with search, shortcuts, world clocks, optional weather, a GitHub workspace and an AI hub. [Open the app](https://nu-tab.pages.dev/).
+
+</td>
+<td width="50%" valign="top">
+
+**[SkyJump3D](https://github.com/Chimthuwu/SkyJump3D)**
+
+A first-person 3D sky-city platformer with traversal abilities, vehicles, combat, themed biomes and co-op. [Play](https://sky-jump.pages.dev/).
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Volley Prompt](https://github.com/Chimthuwu/Volley-Prompt)**
+
+<img src="https://raw.githubusercontent.com/Chimthuwu/Volley-Prompt/main/docs/screenshots/composer.png" alt="Volley Prompt composer" width="100%">
+
+A Windows desktop app where Writer and Reviewer AIs iterate on prompts, with project-folder and screenshot support.
+
+</td>
+<td width="50%" valign="top">
+
+**[AI-Powered Discord Server Generator](https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator)**
+
+<img src="https://raw.githubusercontent.com/Chimthuwu/AI-Powered-Discord-Server-Generator/master/screenshots/preview.png" alt="Preview of an AI-generated Discord server layout" width="100%">
+
+Describe a community and generate a reviewable Discord layout of categories, channels and roles, then approve it to build the server.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[PsydeClip](https://github.com/Chimthuwu/PsydeClip)**
+
+<img src="https://raw.githubusercontent.com/Chimthuwu/PsydeClip/main/marketing-site/public/shots/main-modern.png" alt="PsydeClip recording interface" width="100%">
+
+A Windows system-audio recorder with a rolling capture buffer, live visualisers and audio-to-MIDI export. [Website](https://psydeclip.pages.dev/) · [Download](https://github.com/Chimthuwu/PsydeClip/releases/latest).
+
+</td>
+<td width="50%" valign="top">
+
+**[PsydeNote](https://github.com/Chimthuwu/PsydeNote)**
+
+<img src="https://raw.githubusercontent.com/Chimthuwu/PsydeNote/main/docs/screenshots/synth.png" alt="PsydeNote FM and PM synthesizer interface" width="100%">
+
+An experimental FM/PM software synthesizer for VST3 and Windows standalone, with four operators, modulation, filters and effects.
+
+</td>
+</tr>
+</table>
 
 ---
 
