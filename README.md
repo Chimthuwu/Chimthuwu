@@ -28,6 +28,9 @@ A selection of projects I'm most proud of — from AI-powered Discord tools to a
 A Windows desktop app where a Writer AI drafts a prompt and a Reviewer AI critiques it, going back and forth until the result is approved. Supports screenshots, project folders and models from multiple providers.
 
 <a href="https://github.com/Chimthuwu/Volley-Prompt"><img src="https://raw.githubusercontent.com/Chimthuwu/Volley-Prompt/main/docs/screenshots/composer.png" alt="Volley Prompt composer" width="100%"></a>
+<p align="center">
+  <a href="https://github.com/Chimthuwu/Volley-Prompt"><img src="https://raw.githubusercontent.com/Chimthuwu/Volley-Prompt/main/docs/screenshots/result.png" alt="Volley Prompt reviewed result" width="49%"></a>
+</p>
 
 [Watch the volley demo](https://raw.githubusercontent.com/Chimthuwu/Volley-Prompt/main/docs/gifs/02-volley.gif)
 
@@ -43,6 +46,10 @@ A Windows desktop app where a Writer AI drafts a prompt and a Reviewer AI critiq
 An AI-powered server designer that turns a natural-language prompt into a complete server layout — categories, channels and roles. Review the generated structure first, then approve it to build the server live. Uses free models through OpenRouter.
 
 <a href="https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator"><img src="https://raw.githubusercontent.com/Chimthuwu/AI-Powered-Discord-Server-Generator/master/screenshots/preview.png" alt="AI-generated Discord server layout preview" width="100%"></a>
+<p align="center">
+  <a href="https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator"><img src="https://raw.githubusercontent.com/Chimthuwu/AI-Powered-Discord-Server-Generator/master/screenshots/prompt-modal.png" alt="AI server designer prompt" width="49%"></a>
+  <a href="https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator"><img src="https://raw.githubusercontent.com/Chimthuwu/AI-Powered-Discord-Server-Generator/master/screenshots/preview-buttons.png" alt="Approve or cancel generated server layout" width="49%"></a>
+</p>
 
 **Discord · Python · OpenRouter · AI generation**
 
@@ -68,7 +75,11 @@ An AI-agent-guided bot provisioning runbook that builds a complete Discord bot f
 
 A Windows system-audio recorder that continuously captures into a rolling memory buffer. Save the last few minutes on demand, record specific output devices, explore live visualisers and export audio or MIDI.
 
-<a href="https://github.com/Chimthuwu/PsydeClip"><img src="https://raw.githubusercontent.com/Chimthuwu/PsydeClip/main/marketing-site/public/shots-user/live-demo.gif" alt="PsydeClip live interface demonstration" width="100%"></a>
+<a href="https://github.com/Chimthuwu/PsydeClip"><img src="https://raw.githubusercontent.com/Chimthuwu/PsydeClip/main/marketing-site/public/shots-user/hero-modern.png" alt="PsydeClip main interface" width="100%"></a>
+<p align="center">
+  <a href="https://github.com/Chimthuwu/PsydeClip"><img src="https://raw.githubusercontent.com/Chimthuwu/PsydeClip/main/marketing-site/public/shots-user/modern-midi.png" alt="PsydeClip audio-to-MIDI view" width="49%"></a>
+  <a href="https://github.com/Chimthuwu/PsydeClip"><img src="https://raw.githubusercontent.com/Chimthuwu/PsydeClip/main/marketing-site/public/shots-user/classic-grid-recording.png" alt="PsydeClip recording view" width="49%"></a>
+</p>
 
 [Website](https://psydeclip.pages.dev/) · [Download](https://github.com/Chimthuwu/PsydeClip/releases/latest)
 
@@ -86,6 +97,10 @@ A Windows system-audio recorder that continuously captures into a rolling memory
 A VST3 and Windows standalone instrument with four FM/PM operators, wavetable and sample sources, dual filters, effects, modulation and a layered arpeggiator/step sequencer.
 
 <a href="https://github.com/Chimthuwu/PsydeNote"><img src="https://raw.githubusercontent.com/Chimthuwu/PsydeNote/main/docs/screenshots/synth.png" alt="PsydeNote synthesizer interface" width="100%"></a>
+<p align="center">
+  <a href="https://github.com/Chimthuwu/PsydeNote"><img src="https://raw.githubusercontent.com/Chimthuwu/PsydeNote/main/docs/screenshots/arp.png" alt="PsydeNote arpeggiator and sequencer" width="49%"></a>
+  <a href="https://github.com/Chimthuwu/PsydeNote"><img src="https://raw.githubusercontent.com/Chimthuwu/PsydeNote/main/docs/screenshots/effects.png" alt="PsydeNote effects panel" width="49%"></a>
+</p>
 
 **C++ · JUCE · Elementary Audio · VST3**
 
