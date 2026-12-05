@@ -50,29 +50,11 @@ A minimal new-tab workspace with search, shortcuts, world clocks, optional weath
 </td>
 <td width="50%" valign="top">
 
-**[SkyJump3D](https://github.com/Chimthuwu/SkyJump3D)**
-
-A first-person 3D sky-city platformer with traversal abilities, vehicles, combat, themed biomes and co-op. [Play](https://sky-jump.pages.dev/).
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 **[Volley Prompt](https://github.com/Chimthuwu/Volley-Prompt)**
 
 <img src="https://raw.githubusercontent.com/Chimthuwu/Volley-Prompt/main/docs/gifs/02-volley.gif" alt="Volley Prompt in action" width="100%">
 
 A Windows desktop app where Writer and Reviewer AIs iterate on prompts, with project-folder and screenshot support.
-
-</td>
-<td width="50%" valign="top">
-
-**[AI-Powered Discord Server Generator](https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator)**
-
-<img src="https://raw.githubusercontent.com/Chimthuwu/AI-Powered-Discord-Server-Generator/master/screenshots/preview.png" alt="Preview of an AI-generated Discord server layout" width="100%">
-
-Describe a community and generate a reviewable Discord layout of categories, channels and roles, then approve it to build the server.
 
 </td>
 </tr>
