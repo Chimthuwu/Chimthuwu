@@ -89,13 +89,9 @@ A broader index of public projects, experiments and tools.
 ### Apps & productivity
 
 - **[Suno Slice](https://github.com/Chimthuwu/Suno-Slice)** — A browser-based song prompt planner that breaks a track into opening, development and payoff sections. [Open the studio](https://suno-slice.pages.dev/).
-- **[Rap Vault](https://github.com/Chimthuwu/Rap-Vault)** — A local-first library for writing, organising, importing and exporting lyrics. [Open Rap Vault](https://main.rap-vault.pages.dev/).
-- **[ChatVault](https://github.com/Chimthuwu/chatvault)** — A local-first toolkit for preserving and exporting AI conversations. [Open the web app](https://chat-vault.pages.dev/).
 - **[RailScope](https://github.com/Chimthuwu/RailScope)** — Live Sydney and NSW transport information, service details, vehicle maps and saved journeys. [Open RailScope](https://railscope.pages.dev/).
 - **[Hydration Reminder](https://github.com/Chimthuwu/Hydration-Reminder)** — A Windows desktop reminder with a persistent countdown, alerts, audio options and customisable settings.
-- **[SpriteCut](https://github.com/Chimthuwu/Sprite-Cutter)** — A browser-based sprite-sheet slicer and GIF animator.
 - **[Kanji Cave](https://github.com/Chimthuwu/Kanji-Cave)** — A playful Japanese-learning app with vocabulary games, reading exercises and spaced-repetition review. [Play in your browser](https://kanji-cave.pages.dev/).
-- **[Event-Smart](https://github.com/Chimthuwu/Event-Smart)** — A real-time 3D event production planner for lighting, audio systems and venue layouts. [Open the studio](https://eventsmart.pages.dev/).
 
 ### Creative software & audio
 
