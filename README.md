@@ -61,7 +61,7 @@ A first-person 3D sky-city platformer with traversal abilities, vehicles, combat
 
 **[Volley Prompt](https://github.com/Chimthuwu/Volley-Prompt)**
 
-<img src="https://raw.githubusercontent.com/Chimthuwu/Volley-Prompt/main/docs/screenshots/composer.png" alt="Volley Prompt composer" width="100%">
+<img src="https://raw.githubusercontent.com/Chimthuwu/Volley-Prompt/main/docs/gifs/02-volley.gif" alt="Volley Prompt in action" width="100%">
 
 A Windows desktop app where Writer and Reviewer AIs iterate on prompts, with project-folder and screenshot support.
 
@@ -140,16 +140,11 @@ A broader index of public projects, experiments and tools.
 - **[SydForge](https://github.com/Chimthuwu/SydForge)** — A procedural Sydney-inspired city and game-world building project.
 - **[Sydney OSM World](https://github.com/Chimthuwu/Sydney)** — A geographic data pipeline that turns OpenStreetMap data into a structured world specification for a fictionalised Sydney game city.
 - **[Terraria 3D](https://github.com/Chimthuwu/Terraria3D)** — A 3D Terraria-inspired sandbox built with Godot, featuring streamed voxel terrain, biomes, mining, crafting and progression systems.
-- **[Driftfall](https://github.com/Chimthuwu/Driftfall)** — A multi-realm survival exploration project across floating isles and the Hollow.
-- **[Pacman3D](https://github.com/Chimthuwu/Pacman3D)** — A true-3D synthwave take on Pac-Man, built with Three.js.
 - **[Cyber Chess](https://github.com/Chimthuwu/Cyber-Chess)** — Classic chess with a neon cyberpunk presentation, AI opponent and local multiplayer. [Play it](https://cyber-chess.pages.dev/).
 - **[Glitch Invaders](https://github.com/Chimthuwu/Glitch-Invaders)** — A synthwave arcade shooter with bosses, power-ups and multiple game modes.
 - **[UwU Invaders](https://github.com/Chimthuwu/UwU-Invaders)** — A chaotic browser-based arcade space shooter. [Play it](https://uwu-invaders-uwu.pages.dev/).
 - **[Neon Snake](https://github.com/Chimthuwu/Snake)** — A synthwave Snake game with multiple themes, modes, power-ups and audio-reactive visuals.
 - **[Hollowland](https://github.com/Chimthuwu/hollowland-voxel-survival)** — An early voxel survival-horror prototype with mining, crafting, biomes and hostile creatures. [Play the prototype](https://hollowland-voxel-survival.chimske.workers.dev/).
-- **[Midnight Sploogecraft](https://github.com/Chimthuwu/midnight-sploogecraft)** — A dark neon cyberpunk voxel-city experiment built with Godot.
-- **[OSRS — Gielinor Living World](https://github.com/Chimthuwu/OSRS---Gielinor-Living-World)** — An early Old School RuneScape-inspired world project.
-- **[Lumen](https://github.com/Chimthuwu/Lumen)** — An archived 3D-world experiment.
 
 ### Themes & small experiments
 
