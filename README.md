@@ -88,6 +88,7 @@ A broader index of public projects, experiments and tools.
 
 ### Apps & productivity
 
+- **[Win95 Android Launcher](https://github.com/Chimthuwu/Win95-Android-Launcher)** — A Windows 95-style Android home-screen launcher with draggable desktop icons, classic windows and a Start menu, plus an optional browser-based PC layout editor. [Open the app](https://windows-95.pages.dev/).
 - **[Suno Slice](https://github.com/Chimthuwu/Suno-Slice)** — A browser-based song prompt planner that breaks a track into opening, development and payoff sections. [Open the studio](https://suno-slice.pages.dev/).
 - **[RailScope](https://github.com/Chimthuwu/RailScope)** — Live Sydney and NSW transport information, service details, vehicle maps and saved journeys. [Open RailScope](https://railscope.pages.dev/).
 - **[Hydration Reminder](https://github.com/Chimthuwu/Hydration-Reminder)** — A Windows desktop reminder with a persistent countdown, alerts, audio options and customisable settings.
