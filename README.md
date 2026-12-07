@@ -108,16 +108,12 @@ A broader index of public projects, experiments and tools.
 
 ### Apps & productivity
 
-- **[Win95 Android Launcher](https://github.com/Chimthuwu/Win95-Android-Launcher)** — A Windows 95-style Android home-screen launcher with draggable desktop icons, classic windows and a Start menu, plus an optional browser-based PC layout editor. [Open the app](https://windows-95.pages.dev/).
-- **[Suno Slice](https://github.com/Chimthuwu/Suno-Slice)** — A browser-based song prompt planner that breaks a track into opening, development and payoff sections. [Open the studio](https://suno-slice.pages.dev/).
 - **[RailScope](https://github.com/Chimthuwu/RailScope)** — Live Sydney and NSW transport information, service details, vehicle maps and saved journeys. [Open RailScope](https://railscope.pages.dev/).
 - **[Hydration Reminder](https://github.com/Chimthuwu/Hydration-Reminder)** — A Windows desktop reminder with a persistent countdown, alerts, audio options and customisable settings.
 - **[Kanji Cave](https://github.com/Chimthuwu/Kanji-Cave)** — A playful Japanese-learning app with vocabulary games, reading exercises and spaced-repetition review. [Play in your browser](https://kanji-cave.pages.dev/).
 
 ### Creative software & audio
 
-- **[PsydeClip](https://github.com/Chimthuwu/PsydeClip)** — A Windows system-audio recorder with a rolling capture buffer, live visualisers and audio-to-MIDI export. [Website](https://psydeclip.pages.dev/) · [Download](https://github.com/Chimthuwu/PsydeClip/releases/latest).
-- **[PsydeNote](https://github.com/Chimthuwu/PsydeNote)** — An experimental FM/PM software synthesizer for VST3 and Windows standalone, with four operators, modulation, filters and effects.
 - **[MBIRA](https://github.com/Chimthuwu/MBIRA)** — A physically modelled virtual mbira instrument, with a JavaScript sound engine and native/VST3 hosting experiments.
 - **[SensiblSound](https://github.com/Chimthuwu/SensiblSound)** — A browser-based vocal recording studio with a multitrack timeline, takes, layers and built-in effects.
 - **[VST3-to-CLAP](https://github.com/Chimthuwu/VST3-to-CLAP)** — A desktop utility that wraps installed VST3 plug-ins so they can be used in CLAP hosts.
@@ -125,7 +121,6 @@ A broader index of public projects, experiments and tools.
 
 ### AI, Discord & developer tools
 
-- **[Volley Prompt](https://github.com/Chimthuwu/Volley-Prompt)** — A Windows app where Writer and Reviewer AIs iterate on prompts, with project-folder and screenshot support.
 - **[AI-Powered Discord Server Generator](https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator)** — Describe a community and generate a reviewable Discord layout of categories, channels and roles.
 - **[BotKit](https://github.com/Chimthuwu/botkit)** — An AI-agent-guided runbook for provisioning a feature-rich Discord bot from a blank folder.
 - **[Free Fallback Kit](https://github.com/Chimthuwu/Free-Fallback-Kit)** — Tooling and patterns for resilient LLM fallback chains across independent free-tier quota pools.
