@@ -21,11 +21,11 @@ A selection of flagship projects across desktop software, creative tools, AI uti
 <tr>
 <td width="50%" valign="top">
 
-**[Desktop Time Machine](https://github.com/Chimthuwu/desktop-time-machine)**
+**[Win95 Android Launcher](https://github.com/Chimthuwu/Win95-Android-Launcher)**
 
-<img src="https://raw.githubusercontent.com/Chimthuwu/desktop-time-machine/HEAD/screenshots/gallery-win95.png" alt="Desktop Time Machine showing a Windows 95 desktop" width="100%">
+<img src="https://raw.githubusercontent.com/Chimthuwu/Win95-Android-Launcher/main/web/og.png" alt="Win95 Android Launcher preview" width="100%">
 
-A Windows retro-computing simulator with interchangeable desktops inspired by Windows 95, XP, classic Mac OS, Amiga and more.
+A Windows 95-style Android launcher with draggable desktop icons, classic windows, a Start menu and a browser-based PC layout editor. [Open the web editor](https://windows-95.pages.dev/).
 
 </td>
 <td width="50%" valign="top">
@@ -72,9 +72,29 @@ A Windows system-audio recorder with a rolling capture buffer, live visualisers 
 
 **[PsydeNote](https://github.com/Chimthuwu/PsydeNote)**
 
-<img src="https://raw.githubusercontent.com/Chimthuwu/PsydeNote/main/docs/screenshots/synth.png" alt="PsydeNote FM and PM synthesizer interface" width="100%">
+<img src="https://raw.githubusercontent.com/Chimthuwu/PsydeNote/main/psydenote.gif" alt="PsydeNote animated synthesizer interface preview" width="100%">
 
 An experimental FM/PM software synthesizer for VST3 and Windows standalone, with four operators, modulation, filters and effects.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Desktop Time Machine](https://github.com/Chimthuwu/desktop-time-machine)**
+
+<img src="https://raw.githubusercontent.com/Chimthuwu/desktop-time-machine/HEAD/screenshots/gallery-win95.png" alt="Desktop Time Machine showing a Windows 95 desktop" width="100%">
+
+A Windows retro-computing simulator with interchangeable desktops inspired by Windows 95, XP, classic Mac OS, Amiga and more.
+
+</td>
+<td width="50%" valign="top">
+
+**[Suno Slice](https://github.com/Chimthuwu/Suno-Slice)**
+
+<img src="https://raw.githubusercontent.com/Chimthuwu/Suno-Slice/main/docs/screenshots/studio.png" alt="Suno Slice studio interface" width="100%">
+
+A browser-based music creation workspace for shaping track ideas into structured Suno prompts, with a focused studio workflow. [Open the studio](https://suno-slice.pages.dev/).
 
 </td>
 </tr>
