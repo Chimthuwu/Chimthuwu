@@ -63,7 +63,7 @@ A Windows desktop app where Writer and Reviewer AIs iterate on prompts, with pro
 
 **[PsydeClip](https://github.com/Chimthuwu/PsydeClip)**
 
-<img src="https://raw.githubusercontent.com/Chimthuwu/PsydeClip/main/marketing-site/public/shots-user/sample.png" alt="PsydeClip recording interface" width="100%">
+<img src="https://raw.githubusercontent.com/Chimthuwu/PsydeClip/main/psydeclip.gif" alt="PsydeClip animated interface preview" width="100%">
 
 A Windows system-audio recorder with a rolling capture buffer, live visualisers and audio-to-MIDI export. [Website](https://psydeclip.pages.dev/) · [Download](https://github.com/Chimthuwu/PsydeClip/releases/latest).
 
