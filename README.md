@@ -111,6 +111,8 @@ A Windows retro-computing simulator with interchangeable desktops inspired by Wi
 
 **Orbitone**
 
+<img src="https://raw.githubusercontent.com/Chimthuwu/Chimthuwu/main/Orbitone.gif" alt="Orbitone animated synthesizer and sequencer preview" width="100%">
+
 Experimental synthesizer and interactive audio visualizer. In collaboration with [Puvniverse](https://github.com/o0space0o). Currently in development.
 
 </td>
