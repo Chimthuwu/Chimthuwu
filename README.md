@@ -9,6 +9,9 @@ I build creative software, audio tools, interactive experiences and practical de
 [![GitHub](https://img.shields.io/badge/GitHub-Chimthuwu-181717?style=flat-square&logo=github)](https://github.com/Chimthuwu)
 [![Music](https://img.shields.io/badge/Music-SoundCloud-FF5500?style=flat-square&logo=soundcloud&logoColor=white)](https://soundcloud.com/memoske)
 
+[![Contact](https://img.shields.io/badge/Contact-Email-555555?style=flat-square)](mailto:chimii666@hotmail.com)
+[![Support](https://img.shields.io/badge/Support-PayPal-003087?style=flat-square&logo=paypal)](#contact--support)
+
 </div>
 
 ---
@@ -18,6 +21,22 @@ I build creative software, audio tools, interactive experiences and practical de
 A selection of flagship projects across desktop software, creative tools, AI utilities and games.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+**[Stooge Wars](https://github.com/Chimthuwu/stooge-wars)**
+
+A Godot arena shooter with varied combat modes, vehicles and explorable environments.
+
+</td>
+<td width="50%" valign="top">
+
+**[ChimiChop](https://github.com/Chimthuwu/Chimi-Chop)**
+
+A JUCE-based sample chopping and multisampling instrument.
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -90,11 +109,9 @@ A Windows retro-computing simulator with interchangeable desktops inspired by Wi
 </td>
 <td width="50%" valign="top">
 
-**[Suno Slice](https://github.com/Chimthuwu/Suno-Slice)**
+**Orbitone**
 
-<img src="https://raw.githubusercontent.com/Chimthuwu/Suno-Slice/main/docs/screenshots/studio.png" alt="Suno Slice studio interface" width="100%">
-
-A browser-based music creation workspace for shaping track ideas into structured Suno prompts, with a focused studio workflow. [Open the studio](https://suno-slice.pages.dev/).
+Experimental synthesizer and interactive audio visualizer. In collaboration with [Pavniverse](https://github.com/o0space0o). Currently in development.
 
 </td>
 </tr>
@@ -106,30 +123,48 @@ A browser-based music creation workspace for shaping track ideas into structured
 
 A broader index of public projects, experiments and tools.
 
-### Apps & productivity
+### 🖥️ Apps & productivity
+
+- **[Nu-Tab](https://github.com/Chimthuwu/Nu-Tab)** — Customisable browser workspace.
+- **[Win95 Android Launcher](https://github.com/Chimthuwu/Win95-Android-Launcher)** — Retro Android desktop launcher.
+- **[Desktop Time Machine](https://github.com/Chimthuwu/desktop-time-machine)** — Retro desktop simulator.
 
 - **[RailScope](https://github.com/Chimthuwu/RailScope)** — Live Sydney and NSW transport information, service details, vehicle maps and saved journeys. [Open RailScope](https://railscope.pages.dev/).
 - **[Hydration Reminder](https://github.com/Chimthuwu/Hydration-Reminder)** — A Windows desktop reminder with a persistent countdown, alerts, audio options and customisable settings.
 - **[Kanji Cave](https://github.com/Chimthuwu/Kanji-Cave)** — A playful Japanese-learning app with vocabulary games, reading exercises and spaced-repetition review. [Play in your browser](https://kanji-cave.pages.dev/).
 
-### Creative software & audio
+### 🎛️ Music & audio
+
+- **[Suno Slice](https://github.com/Chimthuwu/Suno-Slice)** — Music prompt workspace.
+- **[ChimiChop](https://github.com/Chimthuwu/Chimi-Chop)** — Sample chopping instrument.
+- **Orbitone** — Synthesizer and visualizer, with [Pavniverse](https://github.com/o0space0o).
 
 - **[MBIRA](https://github.com/Chimthuwu/MBIRA)** — A physically modelled virtual mbira instrument, with a JavaScript sound engine and native/VST3 hosting experiments.
 - **[SensiblSound](https://github.com/Chimthuwu/SensiblSound)** — A browser-based vocal recording studio with a multitrack timeline, takes, layers and built-in effects.
 - **[VST3-to-CLAP](https://github.com/Chimthuwu/VST3-to-CLAP)** — A desktop utility that wraps installed VST3 plug-ins so they can be used in CLAP hosts.
 - **[Bitwig MIDIplus Smartpad](https://github.com/Chimthuwu/Bitwig-MIDIplus-Smartpad)** — A Bitwig Studio controller script for the MIDIPLUS Smartpad, with an 8×8 clip launcher and LED feedback.
 
-### AI, Discord & developer tools
+### 🤖 AI & developer tools
+
+- **VolleyOS** — AI-assisted application building platform (in development).
+- **[Volley Prompt](https://github.com/Chimthuwu/Volley-Prompt)** — Collaborative AI prompt iteration.
+- **[ChatVault](https://github.com/Chimthuwu/chatvault)** — Chat export and archiving tools.
 
 - **[AI-Powered Discord Server Generator](https://github.com/Chimthuwu/AI-Powered-Discord-Server-Generator)** — Describe a community and generate a reviewable Discord layout of categories, channels and roles.
 - **[BotKit](https://github.com/Chimthuwu/botkit)** — An AI-agent-guided runbook for provisioning a feature-rich Discord bot from a blank folder.
 - **[Free Fallback Kit](https://github.com/Chimthuwu/Free-Fallback-Kit)** — Tooling and patterns for resilient LLM fallback chains across independent free-tier quota pools.
+### 🛠️ Hermes ecosystem
+
 - **[Shut-Up-Hermes](https://github.com/Chimthuwu/Shut-Up-Hermes)** — A Discord-side control extension with an inline stop button for cutting off an overlong Hermes response.
 - **[Hermes Workforge](https://github.com/Chimthuwu/hermes-workforge)** — A mission-control and observability layer for autonomous AI work, built around a shared event stream and worker state.
 - **[Hermes Slash Command Manifest](https://github.com/Chimthuwu/Hermes-Slash-Command-Manifest-)** — A version-controlled manifest designed to keep Hermes' native Discord slash-command definitions stable across restarts and model changes.
+### 🎨 Other interactive tools
+
 - **[Nexus Oracle](https://github.com/Chimthuwu/nexus-oracle)** — A 3D Magic: The Gathering companion with an AI Oracle, searchable card archive and an in-progress duel view.
 
-### Games & interactive worlds
+### 🎮 Games & interactive worlds
+
+- **[Stooge Wars](https://github.com/Chimthuwu/stooge-wars)** — Arena shooter.
 
 - **[SydForge](https://github.com/Chimthuwu/SydForge)** — A procedural Sydney-inspired city and game-world building project.
 - **[Sydney OSM World](https://github.com/Chimthuwu/Sydney)** — A geographic data pipeline that turns OpenStreetMap data into a structured world specification for a fictionalised Sydney game city.
@@ -140,11 +175,17 @@ A broader index of public projects, experiments and tools.
 - **[Neon Snake](https://github.com/Chimthuwu/Snake)** — A synthwave Snake game with multiple themes, modes, power-ups and audio-reactive visuals.
 - **[Hollowland](https://github.com/Chimthuwu/hollowland-voxel-survival)** — An early voxel survival-horror prototype with mining, crafting, biomes and hostile creatures. [Play the prototype](https://hollowland-voxel-survival.chimske.workers.dev/).
 
-### Themes & small experiments
+### 🧪 Themes & small experiments
 
 - **[DIKORD Themes](https://github.com/Chimthuwu/DIKORD-Themes)** — A collection of 16 custom Discord themes for Vencord.
 - **[Cloud Agent HQ](https://github.com/Chimthuwu/Cloud-Agent-HQ)** — An early-stage concept for coordinating coding workers through GitHub Actions; not presented as a finished product.
 
+
+## Contact & support
+
+For enquiries, collaborations or feedback: [chimii666@hotmail.com](mailto:chimii666@hotmail.com).
+
+If you enjoy my projects and would like to support their development, you can send an optional donation via [PayPal](https://www.paypal.com/) to **chimii666@hotmail.com**.
 
 ## Technologies
 
