@@ -111,7 +111,7 @@ A Windows retro-computing simulator with interchangeable desktops inspired by Wi
 
 **Orbitone**
 
-Experimental synthesizer and interactive audio visualizer. In collaboration with [Pavniverse](https://github.com/o0space0o). Currently in development.
+Experimental synthesizer and interactive audio visualizer. In collaboration with [Puvniverse](https://github.com/o0space0o). Currently in development.
 
 </td>
 </tr>
@@ -137,7 +137,7 @@ A broader index of public projects, experiments and tools.
 
 - **[Suno Slice](https://github.com/Chimthuwu/Suno-Slice)** — Music prompt workspace.
 - **[ChimiChop](https://github.com/Chimthuwu/Chimi-Chop)** — Sample chopping instrument.
-- **Orbitone** — Synthesizer and visualizer, with [Pavniverse](https://github.com/o0space0o).
+- **Orbitone** — Synthesizer and visualizer, with [Puvniverse](https://github.com/o0space0o).
 
 - **[MBIRA](https://github.com/Chimthuwu/MBIRA)** — A physically modelled virtual mbira instrument, with a JavaScript sound engine and native/VST3 hosting experiments.
 - **[SensiblSound](https://github.com/Chimthuwu/SensiblSound)** — A browser-based vocal recording studio with a multitrack timeline, takes, layers and built-in effects.
