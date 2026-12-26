@@ -24,16 +24,24 @@ A selection of flagship projects across desktop software, creative tools, AI uti
 <tr>
 <td width="50%" valign="top">
 
-**[Stooge Wars](https://github.com/Chimthuwu/stooge-wars)**
+**[STOOGE WARS](https://github.com/Chimthuwu/stooge-wars)**
 
-A Godot arena shooter with varied combat modes, vehicles and explorable environments.
+<a href="https://stooge-wars.pages.dev/"><img src="https://raw.githubusercontent.com/Chimthuwu/Chimthuwu/main/StoogeWars.gif" alt="Stooge Wars gameplay: arena fights, swarms, vehicles and dinosaurs" width="100%"></a>
+
+*An explosive arena shooter packed with chaotic combat, outrageous weapons and wildly different worlds.*
+
+**[DOWNLOAD & PLAY](https://stooge-wars.pages.dev/)** · [Windows ZIP](https://github.com/Chimthuwu/stooge-wars/releases/latest/download/StoogeWars-windows.zip) · [Source](https://github.com/Chimthuwu/stooge-wars)
 
 </td>
 <td width="50%" valign="top">
 
-**[ChimiChop](https://github.com/Chimthuwu/Chimi-Chop)**
+**[CHIMICHOP](https://github.com/Chimthuwu/Chimi-Chop)**
 
-A JUCE-based sample chopping and multisampling instrument.
+<a href="https://github.com/Chimthuwu/Chimi-Chop"><img src="https://raw.githubusercontent.com/Chimthuwu/Chimthuwu/main/ChimiChop.gif" alt="ChimiChop animated tour of its screens: chopping a waveform, pads, stems and the key map" width="100%"></a>
+
+*Slice samples. Shape sounds. Build something ridiculous.*
+
+A JUCE sample chopper and multisampler (VST3 on Windows, VST3 and LV2 on Linux). **[Download](https://github.com/Chimthuwu/Chimi-Chop/releases/latest)** · [Source](https://github.com/Chimthuwu/Chimi-Chop)
 
 </td>
 </tr>
